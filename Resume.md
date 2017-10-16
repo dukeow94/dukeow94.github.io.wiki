@@ -1,7 +1,9 @@
 
 # 고현수 Hyeonsu Go
 _iOS Developer_, _Student_
+
 _Seoul, Korea_
+
 dukeow94@snu.ac.kr
 
 ***
