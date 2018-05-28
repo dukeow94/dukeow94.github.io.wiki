@@ -8,7 +8,7 @@ dukeow94@snu.ac.kr
 
 ***
 
-## 교육 Education
+## 학업 Education
 고등학교 Highschool
 * _2010 - 2012_ | 전북대학교 사범대학 부설 고등학교 _Chonbuk National University Highschool_
 
