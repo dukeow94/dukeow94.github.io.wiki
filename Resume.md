@@ -25,6 +25,10 @@ dukeow94@snu.ac.kr
 * [야광팬](https://itunes.apple.com/kr/app/야광팬/id1130272203?mt=8) - Baseball real-time relay application.
 * [레모니즈(Lemonis)](https://itunes.apple.com/kr/app/레모니즈-라이브스코어-스포츠토토-분석정보/id1164442316?mt=8) - Real-time sports information application.
 
+### 프로젝트 Project
+### _2017.11 - 2018.01_ | Washow iOS 어플리케이션 개발, Jocoos
+* [Washow](https://itunes.apple.com/kr/app/washow/id1319827000?mt=8&app=itunes&ign-mpt=uo%3D4) - 
+
 ***
 
 ## 기술 Language / Framework
