@@ -15,7 +15,6 @@ dukeow94@snu.ac.kr
 대학교 University
 * _2013 - now_ | 서울대학교 컴퓨터공학부 _Seoul National University, Department of Computer Science & Engineering_
    > 운영체제, 시스템 프로그래밍, 알고리즘, PL...  
-   > 현재 4학년 _Current: 4th grade_
 
 ***
 
