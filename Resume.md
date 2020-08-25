@@ -2,7 +2,7 @@
 # 고현수 Hyeonsu Go
 iOS 개발자 _iOS Developer_
 
-학생 _Student_
+대학원생생 _Graduate student_
 
 dukeow94@snu.ac.kr
 
