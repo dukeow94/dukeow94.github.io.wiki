@@ -10,12 +10,12 @@ dukeow94@snu.ac.kr
 
 ## 학업 Education
 고등학교 Highschool
-* _2010 - 2012_ | 전북대학교 사범대학 부설 고등학교 _Chonbuk National University Highschool_
+* _2010.03 - 2012.02_ | 전북대학교 사범대학 부설 고등학교 _Chonbuk National University Highschool_
 
 대학교 University
-* _2013 - now_ | 서울대학교 컴퓨터공학부 _Seoul National University, Department of Computer Science & Engineering_
-   > 운영체제, 시스템 프로그래밍, 알고리즘, PL...  
-
+* _2013.03 - 2019.02_ | 서울대학교 컴퓨터공학부 학사 _Bachelor's degree. Seoul National University, Department of Computer Science & Engineering_
+   > 운영체제, 시스템 프로그래밍, 알고리즘, PL...
+* _2019.03 - now_ | 서울대학교 컴퓨터공학부 석사 과정 _Master's course. Seoul National University, Department of Computer Science & Engineering_
 ***
 
 ## 경력 Work
@@ -27,6 +27,8 @@ dukeow94@snu.ac.kr
 ### 프로젝트 Project
 ### _2017.11 - 2018.01_ | Washow iOS 어플리케이션 개발, Jocoos
 * [Washow](https://itunes.apple.com/kr/app/washow/id1319827000?mt=8&app=itunes&ign-mpt=uo%3D4) - 
+### _2018.04 - 2020.04_ | Dailyshot iOS 어플리케이션 개발, dailyshot
+* [dailyshot](https://apps.apple.com/kr/app/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%83%B7-dailyshot/id1286370741)
 
 ***
 
