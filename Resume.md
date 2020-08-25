@@ -9,10 +9,7 @@ dukeow94@snu.ac.kr
 ***
 
 ## 학업 Education
-고등학교 Highschool
 * _2010.03 - 2012.02_ | 전북대학교 사범대학 부설 고등학교 _Chonbuk National University Highschool_
-
-대학교 University
 * _2013.03 - 2019.02_ | 서울대학교 컴퓨터공학부 학사 _Bachelor's degree. Seoul National University, Department of Computer Science & Engineering_
    > 운영체제, 시스템 프로그래밍, 알고리즘, PL...
 * _2019.03 - now_ | 서울대학교 컴퓨터공학부 석사 과정 _Master's course. Seoul National University, Department of Computer Science & Engineering_
