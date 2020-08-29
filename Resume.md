@@ -25,7 +25,7 @@ dukeow94@snu.ac.kr
 ### _2017.11 - 2018.01_ | Washow iOS 어플리케이션 개발, Jocoos
 * [Washow](https://itunes.apple.com/kr/app/washow/id1319827000?mt=8&app=itunes&ign-mpt=uo%3D4) - Live-streaming commercial application
 ### _2018.04 - 2020.04_ | Dailyshot iOS 어플리케이션 개발, dailyshot
-* [dailyshot](https://apps.apple.com/kr/app/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%83%B7-dailyshot/id1286370741) - drink subscription application
+* [dailyshot](https://apps.apple.com/kr/app/id1286370741) - drink subscription application
 
 ***
 
